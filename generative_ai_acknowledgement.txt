@@ -1,0 +1,6 @@
+I forgot to add this part to the pdf report.
+
+I used generative AI to:
+	- clarify some theoretical concepts
+	- help me figure out why scripts weren't working -> the 'sed' commands in the README
+	- refine and reword some of the texts used in the technical report (ChatGPT + Grammarly)
